@@ -55,3 +55,4 @@
 - [الجولة](https://baha.naifalduraywish.com/tour.html): مجسم الأرض من فوق
 - [رحلتك](https://baha.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://baha.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://baha.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
