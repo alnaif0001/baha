@@ -1,0 +1,57 @@
+# أشياء لا تعرفها عن الباحة
+
+> دليل مستقل عن الباحة في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://baha.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الباحة في يوم واحد أو يومين](https://baha.naifalduraywish.com/one-day.html): الضباب هو اللي يحط الجدول، وأنت ترتب عليه.
+- [الأوقات والأسعار في الباحة](https://baha.naifalduraywish.com/hours-prices.html): جنب كل وقت من كتبه، وجنب الناقص أنه ناقص.
+- [الباحة مع العيال](https://baha.naifalduraywish.com/kids.html): ثلاث محطات في اليوم تكفي، وبينها وقت للعب.
+- [فطور الباحة](https://baha.naifalduraywish.com/breakfast.html): افطر قبل العقبة، تحت الخيارات أقل.
+- [وين تاكل في الباحة](https://baha.naifalduraywish.com/traditional-food.html): الدغابيس ما تلقاها في كل مطعم، تلقاها عند أهلها.
+- [كافيهات الباحة](https://baha.naifalduraywish.com/cafes.html): مقهى في مشتل، ومقهى في الدور التاسع، ومقهى وسط الشجر.
+- [مزارع الباحة المفتوحة للزوار](https://baha.naifalduraywish.com/farms.html): المدرج بناه الجد، والحفيد فتح فيه مقهى.
+- [أفضل وقت لزيارة الباحة](https://baha.naifalduraywish.com/best-time.html): بلدان في وقت واحد: جبل بارد وتحته دفا.
+- [كيف توصل الباحة من جدة والطائف والرياض؟](https://baha.naifalduraywish.com/getting-there.html): المدينة فوق، والمطار شرقًا، وتهامة تحت.
+- [ليش سميت الباحة بهذا الاسم؟](https://baha.naifalduraywish.com/why-baha.html): ثلاث عواصم في ثلاثين سنة.
+
+## معالم
+- [قرية ذي عين في الباحة](https://baha.naifalduraywish.com/dhi-ain.html): بيوت حجر على تلة بيضاء، وتحتها عين ما تنقطع.
+- [غابة رغدان في الباحة](https://baha.naifalduraywish.com/raghdan.html): العرعر وراك، وتهامة تحت رجلك لو سمح الغيم.
+- [الجسر الزجاجي في الباحة ومتنزه الأمير حسام](https://baha.naifalduraywish.com/glass-bridge.html): المدينة من جهة، وتهامة من الجهة الثانية.
+- [غابة خيرة وشلالها ومتنزه الأمير مشاري في بني حسن](https://baha.naifalduraywish.com/khairah.html): ماء ينزل من الجبل، وماء ثانٍ يمشي تحت الأرض.
+- [عقبة الباحة](https://baha.naifalduraywish.com/aqabat-al-baha.html): من العرعر إلى الموز، والسيارة على ترس ثقيل.
+- [حصنا الأخوين ومتحف الأخوين في الملد](https://baha.naifalduraywish.com/malad-forts.html): توأم من حجر، وبينهما خطوة.
+- [قرية الأطاولة وقلعة بخروش وقصر بن رقوش](https://baha.naifalduraywish.com/atawlah.html): قرية يفتح أهلها بيوتهم في الصيف.
+- [جبل شدا في الباحة](https://baha.naifalduraywish.com/shada-mountain.html): عرعر بارد فوق، وتهامة حارة من كل جهة.
+- [سوق السبت في بلجرشي](https://baha.naifalduraywish.com/saturday-market.html): يوم واحد في الأسبوع، من قرون.
+- [بلجرشي وين تروح](https://baha.naifalduraywish.com/baljurashi.html): سوق يوم، وغابة وسد وجبل بقية الأسبوع.
+- [تهامة الباحة في الشتاء](https://baha.naifalduraywish.com/tihama-winter.html): فوق 9 درجات في الليل، وتحت ناس تدوّر الظل.
+
+## فصول الدليل
+- [الرئيسية](https://baha.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن الباحة](https://baha.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الباحة](https://baha.naifalduraywish.com/landmarks.html): 31 معلمًا وحال كل واحد
+- [قبل ما تجي](https://baha.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://baha.naifalduraywish.com/eat.html): 52 مكانًا للأكل والقهوة
+- [سفرة الباحة](https://baha.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
+- [الأرض والحجر](https://baha.naifalduraywish.com/history.html): الصخر والماء والحصون
+- [الشجر والطير](https://baha.naifalduraywish.com/nature.html): 12 حكاية من الجبل
+- [النزلة](https://baha.naifalduraywish.com/nazla.html): من العرعر إلى الأراك
+- [الجديد والفعاليات](https://baha.naifalduraywish.com/new.html): وش جاي ووش ما أُعلن
+- [الباحة بالأرقام](https://baha.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://baha.naifalduraywish.com/people.html): العرضة والحرف والكلمات
+- [وش تاخذ معك](https://baha.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://baha.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://baha.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المجتمع](https://baha.naifalduraywish.com/society.html): الأدب والشعر والكرة
+- [الحكاية](https://baha.naifalduraywish.com/story.html): 25 محطة بمصادرها
+- [الجولة](https://baha.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://baha.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://baha.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

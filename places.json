@@ -1,0 +1,767 @@
+{
+ "city": "الباحة",
+ "updated": "2026-12-31",
+ "source": "https://baha.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "dhafir",
+   "name": "قرية الظفير ومسجدها",
+   "area": "الظفير، جنوب شرق وسط الباحة بكيلومتر",
+   "about": "كانت العاصمة قبل الباحة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/why-baha.html",
+   "note": "القرية مفتوحة للمشي من الخارج، والمسجد تقام فيه الصلاة. لم نجد ما يؤكد فتح بيوتها للزوار في 2026."
+  },
+  {
+   "id": "musa",
+   "name": "قرية الموسى التراثية",
+   "area": "قرية الموسى",
+   "about": "قرية رممها أهلها بأيديهم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%89%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/atawlah.html",
+   "note": "نشاطها الأكبر في الصيف. ذكرتها صحيفة المدينة ضمن القرى النشطة في أغسطس 2026، ولم نجد ساعات خارج المهرجان."
+  },
+  {
+   "id": "raghdan",
+   "name": "غابة رغدان",
+   "area": "على حافة الجبل، نحو 4 كم من وسط الباحة",
+   "about": "العرعر فوق، وتهامة تحت رجلك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86",
+   "page": "https://baha.naifalduraywish.com/raghdan.html",
+   "note": "الدليل السياحي للمكتب الاستراتيجي بالباحة يكتب من 7 الصبح إلى 2 بعد منتصف الليل، والدليل بلا تاريخ. لم نجد رسم دخول معلنًا.",
+   "geo": [
+    20.0207,
+    41.4328
+   ]
+  },
+  {
+   "id": "hussam-park",
+   "name": "متنزه الأمير حسام",
+   "area": "القيم، مدينة الباحة",
+   "about": "جسر زجاج 85 مترًا فوق المنحدر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%AD%D8%B3%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/glass-bridge.html",
+   "note": "الدليل السياحي بالباحة يكتب من 7 الصبح إلى 2 بعد منتصف الليل، وهو بلا تاريخ. ودخول المتنزه كان مجانيًا في خبر من 2019. لم نجد ساعات الجسر الزجاجي ولا سعره.",
+   "geo": [
+    20.0115,
+    41.4501
+   ]
+  },
+  {
+   "id": "khairah",
+   "name": "غابة خيرة وشلالها",
+   "area": "خيرة، محافظة بني حسن، شمال غرب الباحة",
+   "about": "بئر نزّلوا فيها الحبال وما لقوا القاع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%AE%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/khairah.html",
+   "note": "الدليل السياحي بالباحة يكتبها مفتوحة طوال اليوم، وهو بلا تاريخ. وجريان الشلال يضعف إذا انقطع المطر.",
+   "geo": [
+    20.0593,
+    41.4003
+   ]
+  },
+  {
+   "id": "mashari-park",
+   "name": "متنزه الأمير مشاري",
+   "area": "محافظة بني حسن",
+   "about": "رجع في صيف 2026 بعد تطوير",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%20%D8%A8%D9%86%D9%8A%20%D8%AD%D8%B3%D9%86",
+   "page": "https://baha.naifalduraywish.com/khairah.html",
+   "note": "متنزه عام، ولم نجد ساعات أو رسومًا معلنة في أخبار 2026."
+  },
+  {
+   "id": "atawlah",
+   "name": "قرية الأطاولة التراثية",
+   "area": "الأطاولة، محافظة القرى، على طريق الباحة الطائف",
+   "about": "3 حصون على تلال بين واديين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://baha.naifalduraywish.com/atawlah.html",
+   "note": "تمر على ممراتها من الخارج. البيوت والحصون تفتح أيام المهرجان، ولم نجد ساعات معلنة خارجه."
+  },
+  {
+   "id": "atawlah-masjid",
+   "name": "مسجد الأطاولة التاريخي",
+   "area": "وسط قرية الأطاولة",
+   "about": "جمعة وحدة كانت تجمع القرى هنا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://baha.naifalduraywish.com/atawlah.html",
+   "note": "مسجد تقام فيه الصلاة، ولم نجد أوقات فتح معلنة خارجها."
+  },
+  {
+   "id": "bakhrush",
+   "name": "قلعة بخروش بن علاس",
+   "area": "قرية الحسن، محافظة القرى",
+   "about": "غرفة بلا شباك للمال والحبوب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A8%D8%AE%D8%B1%D9%88%D8%B4%20%D8%A8%D9%86%20%D8%B9%D9%84%D8%A7%D8%B3",
+   "page": "https://baha.naifalduraywish.com/atawlah.html",
+   "note": "الدليل السياحي بالباحة يكتب من 8 الصبح إلى 6 العصر، ومعها متحف تاريخي. الدليل بلا تاريخ، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "bin-raqqush",
+   "name": "قصر بن رقوش",
+   "area": "بني سار، شمال مدينة الباحة",
+   "about": "اسمه قصر وهو 5 بيوت",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A8%D9%86%20%D8%B1%D9%82%D9%88%D8%B4%20%D8%A8%D9%86%D9%8A%20%D8%B3%D8%A7%D8%B1",
+   "page": "https://baha.naifalduraywish.com/atawlah.html",
+   "note": "رُمم وصار مكان فعاليات تراثية، وفي إحداها فتح من 4 العصر إلى 11 الليل. لم نجد ساعات زيارة ثابتة معلنة في 2026."
+  },
+  {
+   "id": "tawaman",
+   "name": "حصنا الأخوين في الملد",
+   "area": "قرية الملد، جنوب الباحة على طريق بلجرشي",
+   "about": "توأم من حجر بينهما 120 سم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B5%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%88%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/malad-forts.html",
+   "note": "تشوفهما من الخارج في أي وقت. أجزاء منهما داخل أفنية بيوت، ولم نجد ما يؤكد دخولهما."
+  },
+  {
+   "id": "akhawayn-museum",
+   "name": "متحف الأخوين",
+   "area": "قرية الملد، جنوب الباحة",
+   "about": "بدأ بجنبيتين هدية من جد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%A3%D8%AE%D9%88%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/malad-forts.html",
+   "note": "الدليل السياحي بالباحة يكتب أنه يفتح 9 الصبح، ونسخته العربية تختلف عن الإنجليزية في وقت الإغلاق (12 الليل أو 12 الظهر). هو متحف أهلي، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "baha-museum",
+   "name": "متحف الباحة",
+   "area": "وسط مدينة الباحة، والمبنى الجديد قرب غابة رغدان",
+   "about": "متحف قديم صغير وآخر ينتظر الافتتاح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/landmarks.html",
+   "note": "المتحف الإقليمي الجديد لم يُعلن افتتاحه حتى يوليو 2026. والقديم لم نجد صفحة من 2025 أو 2026 تؤكد أنه يستقبل الزوار."
+  },
+  {
+   "id": "suq-raghdan",
+   "name": "سوق رغدان التاريخي",
+   "area": "قرية رغدان، مدينة الباحة",
+   "about": "سوقان فوق وتحت بينهما ممرات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A",
+   "page": "https://baha.naifalduraywish.com/raghdan.html",
+   "note": "الحركة فيه أيام فعاليات الصيف. لم نجد أنه يعمل سوقًا أسبوعيًا الحين."
+  },
+  {
+   "id": "suq-sabt",
+   "name": "سوق السبت في بلجرشي",
+   "area": "بلجرشي",
+   "about": "سلاحك في غمده وثأرك برا السوق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/saturday-market.html",
+   "note": "كل سبت في موقعه، حسب خبر من سبتمبر 2026. لم نجد ساعات محددة."
+  },
+  {
+   "id": "bin-musbih",
+   "name": "متحف محمد بن مصبح",
+   "area": "بلجرشي",
+   "about": "مجسم يشرح كيف يطلع القطران",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%B5%D8%A8%D8%AD%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/baljurashi.html",
+   "note": "متحف خاص. آخر وصف مفصل وجدناه من 2019، ولم نجد ساعات زيارة ولا ما يؤكد أنه مفتوح في 2026."
+  },
+  {
+   "id": "bani-kabir",
+   "name": "بني كبير: قرية العبادل ونزل العايد",
+   "area": "بني كبير، محافظة بلجرشي",
+   "about": "بيت قديم رُمم في 9 سنوات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%B2%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%A8%D9%86%D9%8A%20%D9%83%D8%A8%D9%8A%D8%B1",
+   "page": "https://baha.naifalduraywish.com/baljurashi.html",
+   "note": "نزل العايد من 11 الصبح إلى 9 الليل بحسب الدليل السياحي بالباحة، وهو بلا تاريخ. وقرية العبادل نشاطها مربوط بالفعاليات."
+  },
+  {
+   "id": "janabin",
+   "name": "سد الجنابين ومتنزهه",
+   "area": "وادي الجنابين، جنوب شرق بلجرشي",
+   "about": "كورنيش على سد في الجبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A8%D9%8A%D9%86%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/baljurashi.html",
+   "note": "المتنزه مفتوح طوال اليوم بحسب الدليل السياحي بالباحة، وهو بلا تاريخ.",
+   "geo": [
+    19.9024,
+    41.7118
+   ]
+  },
+  {
+   "id": "qama",
+   "name": "متنزه القمع",
+   "area": "جنوب بلجرشي بنحو 23 كم، على حافة تهامة",
+   "about": "غابة وجارها بركان نايم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D9%82%D9%85%D8%B9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/baljurashi.html",
+   "note": "غابة مفتوحة، ولم نجد ساعات معلنة. فيها مشروع تلفريك قديم إلى جبل أثرب، ولم نجد ما يؤكد أنه يعمل في 2026، فلا تروح عشانه."
+  },
+  {
+   "id": "athrab",
+   "name": "جبل أثرب",
+   "area": "جنوب شرق بلجرشي",
+   "about": "صخر أبيض، ورسوم ملونة في الكهوف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A3%D8%AB%D8%B1%D8%A8%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/baljurashi.html",
+   "note": "جبل مفتوح بلا مركز زوار معلن. لم نجد ما يحدد دروبًا مجهزة أو وصولًا رسميًا لكهف قميشة."
+  },
+  {
+   "id": "mamalah",
+   "name": "موقع المعملة",
+   "area": "شرق العقيق، قرب وادي لغبة",
+   "about": "بلدة معدن فيها خندق عمقه 12 مترًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/landmarks.html",
+   "note": "موقع تنقيب في البر. لم نجد ما يؤكد أنه مفتوح للزيارة أو أن فيه خدمات."
+  },
+  {
+   "id": "aqiq-dam",
+   "name": "سد العقيق ووادي لخية",
+   "area": "غرب العقيق بنحو 6 كم",
+   "about": "بحيرة تحتها بساتين رمان",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%82",
+   "page": "https://baha.naifalduraywish.com/landmarks.html",
+   "note": "السد منشأة مياه، ولم نجد زيارة معلنة لجسمه. وممر الوادي كان في 2021 لسيارات الدفع الرباعي فقط، ولم نجد خبرًا أن الطريق فُتح."
+  },
+  {
+   "id": "dhi-ain",
+   "name": "قرية ذي عين",
+   "area": "محافظة المخواة، أسفل عقبة الباحة",
+   "about": "بيوت حجر فوق تلة رخام، وتحتها عين ما تنقطع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B0%D9%8A%20%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://baha.naifalduraywish.com/dhi-ain.html",
+   "note": "القرية مفتوحة للزوار ولها مركز استقبال كتبت عنه الصحف في 26 نوفمبر 2026، وجنبها حديقة فيها جلسات ومصلى ودورات مياه. ولم نجد ساعات دخول ولا أسعار تذاكر معلنة."
+  },
+  {
+   "id": "dhi-ain-center",
+   "name": "مركز زوار ذي عين",
+   "area": "بجوار قرية ذي عين، محافظة المخواة",
+   "about": "ابدأ منه قبل ما تطلع القرية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B2%D9%88%D8%A7%D8%B1%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B0%D9%8A%20%D8%B9%D9%8A%D9%86",
+   "page": "https://baha.naifalduraywish.com/dhi-ain.html",
+   "note": "كان يستقبل الزوار في 26 نوفمبر 2026. الساعات والرسوم غير منشورة، وزائر في ديسمبر 2022 كتب أنه مجاني."
+  },
+  {
+   "id": "aqabat-albaha",
+   "name": "عقبة الباحة (طريق الملك فهد)",
+   "area": "بين مدينة الباحة والمخواة",
+   "about": "46 كيلو تنزل بك من الضباب إلى الموز",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%82%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/aqabat-al-baha.html",
+   "note": "الطريق سالك في آخر تقرير رسمي عنه (واس، 11 يناير 2026). يُغلق مؤقتًا وقت المطر الغزير وتساقط الصخور."
+  },
+  {
+   "id": "shada-asfal",
+   "name": "جبل شدا الأسفل",
+   "area": "محافظة المخواة",
+   "about": "كهوف سكنها الأجداد وصارت بيوت ضيافة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%B4%D8%AF%D8%A7%20%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D9%84%20%D8%A7%D9%84%D9%85%D8%AE%D9%88%D8%A7%D8%A9",
+   "page": "https://baha.naifalduraywish.com/shada-mountain.html",
+   "note": "كهوف الضيافة ملك أهلها وتُحجز عندهم. كانت تستقبل الزوار في يوليو 2026، ولم نجد أسعارًا منشورة."
+  },
+  {
+   "id": "shada-aala",
+   "name": "محمية جبل شدا الأعلى",
+   "area": "نحو 20 كم شمال غرب المخواة",
+   "about": "جزيرة عرعر باردة وسط حر تهامة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AC%D8%A8%D9%84%20%D8%B4%D8%AF%D8%A7%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89",
+   "page": "https://baha.naifalduraywish.com/shada-mountain.html",
+   "note": "محمية طبيعية فيها قرى مسكونة. لم نجد ساعات أو رسوم دخول معلنة. ودخلت القائمة الخضراء للاتحاد الدولي لصون الطبيعة في 20 ديسمبر 2026."
+  },
+  {
+   "id": "khalaf-khulaif",
+   "name": "قريتا الخلف والخليف",
+   "area": "نحو 4 كم شمال قلوة",
+   "about": "27 كتابة كوفية على حجر البازلت",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AE%D9%84%D9%81%20%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%81%20%D9%82%D9%84%D9%88%D8%A9",
+   "page": "https://baha.naifalduraywish.com/tihama-winter.html",
+   "note": "موقع أثري في الهواء الطلق، ولم نجد إعلانًا عن ساعات زيارة أو خدمات فيه."
+  },
+  {
+   "id": "asda",
+   "name": "موقع العصداء",
+   "area": "محافظة المخواة",
+   "about": "مسجد طلع من تحت التراب، وأُعلن في مارس 2026",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AE%D9%88%D8%A7%D8%A9",
+   "page": "https://baha.naifalduraywish.com/tihama-winter.html",
+   "note": "موقع تنقيب علمي، ولم نجد ما يقول إنه مفتوح للزوار."
+  },
+  {
+   "id": "ahsaba",
+   "name": "وادي الأحسبة",
+   "area": "جنوب المخواة",
+   "about": "مشتى أهل السراة إذا بردت الباحة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D9%88%D8%A7%D8%A9",
+   "page": "https://baha.naifalduraywish.com/tihama-winter.html",
+   "note": "وادٍ مفتوح، وحول السد متنزه ذكرته واس في 24 أكتوبر 2026. لم نجد ساعات معلنة."
+  },
+  {
+   "id": "hazna",
+   "name": "عقبة حزنة",
+   "area": "بين بلجرشي والمخواة",
+   "about": "النزلة الثانية إلى تهامة، من جهة بلجرشي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%82%D8%A8%D8%A9%20%D8%AD%D8%B2%D9%86%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/aqabat-al-baha.html",
+   "note": "تُغلق احترازيًا مع المطر. آخر إغلاق وإعادة فتح وجدنا خبرهما في مارس 2026."
+  },
+  {
+   "id": "c-zaytuna",
+   "name": "مزرعة الزيتونة",
+   "area": "مركز بهر، طريق العقيق",
+   "about": "فوق 4 آلاف شجرة زيتون من 22 صنفًا، ومعصرة يطلع زيتها على رف متجر المزرعة. يقدمون فطورًا عضويًا من محصولهم، وحولك فراولة مائية ومنحل وحديقة طيور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "الخميس إلى السبت حسب دليل 2026، واتصل قبل ما تطلع"
+  },
+  {
+   "id": "c-basateen-allouz",
+   "name": "مزرعة بساتين اللوز",
+   "area": "الخويتم، بني ظبيان",
+   "about": "ممرات مشي بين شجر اللوز والتين والعنب، ومقهى مفتوح لمن جاء يزور فقط. فيها أكواخ خشبية للمبيت بحجز طول السنة، أما الخيل فموسمية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A8%D8%B3%D8%A7%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%B2%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "6 إلى 10:30 صباحًا، ثم 3 عصرًا إلى 9 مساءً حسب دليل 2026"
+  },
+  {
+   "id": "c-mishraq",
+   "name": "مطعم مشراق",
+   "area": "طريق الملك فيصل، مدينة الباحة",
+   "about": "يبدأ من 5 الفجر، فيلحقك قبل الطلعة. فطوره شعبي بالفول والعريكة، وعنده صحن فطور كامل يجمع الأصناف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B4%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "5 صباحًا إلى 1 ظهرًا، ثم 6:30 مساءً إلى 12 حسب دليل 2026"
+  },
+  {
+   "id": "c-khaloofa-baha",
+   "name": "فول خلوفة الباحة",
+   "area": "طريق القدس، وسط مدينة الباحة",
+   "about": "الفول هو الاسم والسمعة، وزوار الصفحات يتفقون عليه ويتفقون كذلك إنه زحمة دايم. جلساته طاولات بسيطة وسعره خفيف، وهو غير فرع بلجرشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%AE%D9%84%D9%88%D9%81%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%82%D8%AF%D8%B3",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-abu-zaid",
+   "name": "مطعم أبو زيد",
+   "area": "وسط مدينة الباحة، قرب مشتل باحة الورد",
+   "about": "فطور شعبي يجمع المعصوب والعريكة والفول والمطبق تحت سقف واحد. ويكمل إلى نصف الليل، فينفع عشاء خفيف بعد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-ramadi",
+   "name": "أبو الخير الرمادي",
+   "area": "طريق غابة شهبة، مدينة الباحة",
+   "about": "فول وتميس ومعصوب وكبدة وشكشوكة، ومكانه على طريق غابة شهبة. يقفل عند الظهر، فلا تخليه لوقت الغداء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "يقفل عند الظهر حسب صفحة محدثة في ديسمبر 2026"
+  },
+  {
+   "id": "c-mathaq-madina",
+   "name": "مطعم مذاق ماضينا",
+   "area": "حي الأزهر، عند مدخل مستشفى الملك فهد",
+   "about": "المكان مرتب على طابع البيت السعودي القديم، والأكل من جنسه: مضغوط وبرياني وإدامات. وله فرع ثانٍ جلساته أقل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B0%D8%A7%D9%82%20%D9%85%D8%A7%D8%B6%D9%8A%D9%86%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-rooh-deerti",
+   "name": "مطعم روح ديرتي",
+   "area": "طريق الملك عبدالعزيز، حي الرايب",
+   "about": "جلسات أرضية واسعة لمن يحب يأكل على السفرة. مندي وحنيذ ومضغوط، يعني غداء مجموعة أو عائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B1%D9%88%D8%AD%20%D8%AF%D9%8A%D8%B1%D8%AA%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-bab-alyemen",
+   "name": "مطعم باب اليمن للمأكولات الشعبية",
+   "area": "الرهوة، طريق الملك عبدالعزيز",
+   "about": "مطبخ يمني شعبي قائمته طويلة: فحسة ومندي وحنيذ ومضبي، والملوح والمعصوب للفطور. فيه جلسات للعائلات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%8A%D9%85%D9%86%20%D8%A7%D9%84%D8%B1%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-barshoumi",
+   "name": "مزرعة برشومي السراة",
+   "area": "شهبة، طريق الملك عبدالعزيز، مدينة الباحة",
+   "about": "مزرعة تين شوكي داخل المدينة، وطلبها المعروف آيسكريم البرشومي. فيها كرفانات للمبيت تطل على حديقة البرشومي والتوت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A8%D8%B1%D8%B4%D9%88%D9%85%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "4 عصرًا إلى 7:30 مساءً تقريبًا حسب دليل 2026"
+  },
+  {
+   "id": "c-khamis-farm",
+   "name": "مزرعة الخميس النموذجية",
+   "area": "قرية بني فروة، الباحة",
+   "about": "نحو 2500 شجرة عنب من الرازقي والطائفي وغيرهما، ومعها فراولة وتوت ولوز. تشتري العنب والفراولة من المزرعة مباشرة، فاسأل عن الموسم قبل ما تجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-souq-raghdan",
+   "name": "سوق رغدان التاريخي",
+   "area": "قرية رغدان",
+   "about": "سوق عمره أكثر من 400 سنة، وترجع له الحركة في الصيف بأكل الأسر المنتجة وحرفهم وعروض شعبية. وفي أغسطس 2026 استضاف «خيرات الباحة» بـ15 جناحًا للمزارعين والنحالين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-honey-fest",
+   "name": "أجنحة مهرجان العسل الدولي",
+   "area": "متنزه الأمير حسام، مدينة الباحة",
+   "about": "أسهل مكان تقارن فيه عسل المنطقة: 45 عارضًا في نسخة يوليو 2026. موسمه الصيف فقط، فتابع موعد النسخة الجاية قبل ما تبني عليه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%AD%D8%B3%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-hussam-park",
+   "name": "عربات وأسر منتجة في متنزه الأمير حسام",
+   "area": "متنزه الأمير حسام، مدينة الباحة",
+   "about": "مقاهٍ وعربات أكل، وبينها أسر منتجة تبيع من شغل بيوتها. وحولك بحيرات صناعية ونافورة راقصة وألعاب للصغار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%AD%D8%B3%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-akhawayn",
+   "name": "مقهى متحف الأخوين",
+   "area": "قرية الملد، جنوب الباحة، قريب من حصنا الأخوين",
+   "about": "متحف في قرية مبنية بالحجر، وفيه مقهى ووجبات شعبية وركن لمطبخ الباحة القديم. تلبس الزي الشعبي وتتصور، وتشوف العرضة إذا وافقت وقتها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%A3%D8%AE%D9%88%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-raghdan-kiosks",
+   "name": "مقاهي وعربات غابة رغدان",
+   "area": "غابة رغدان",
+   "about": "ما هو مقهى واحد، بل مقاهٍ وأكشاك وعربات أكل موزعة داخل المنتزه. خذ قهوتك وامش بها بين الشجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-lavender",
+   "name": "مقاهي حديقة اللافندر",
+   "area": "وسط غابة رغدان",
+   "about": "حديقة داخل غابة رغدان فيها مقاهٍ وجلسات مظللة وممشى. تصلح لقهوة العصر مع العائلة، وفيها مصلى ودورات مياه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1%20%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-pure",
+   "name": "بيور كافيه",
+   "area": "حديقة سانديا، قرب غابة رغدان",
+   "about": "قهوة مختصة وسط الغابة، بعيد عن صوت المدينة. خذها محطة قبل رغدان أو بعدها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D9%88%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Pure%20%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%B3%D8%A7%D9%86%D8%AF%D9%8A%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-fakher",
+   "name": "الفاخر كافيه",
+   "area": "طريق الملك فهد، حي الرايب",
+   "about": "في الدور التاسع والمدينة كلها تحتك، فتعال قبل المغرب وشف الأنوار وهي تولع. وكيكة الزعفران من حلاه المعروف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى نصف الليل تقريبًا حسب دليل 2026"
+  },
+  {
+   "id": "c-orobia",
+   "name": "أوروبيا كافيه",
+   "area": "طريق الملك فيصل، وسط المدينة",
+   "about": "كوخ داخل مشتل نباتات، فتشرب وحولك الزرع مع إنك في وسط البلد. الكركديه عنده مشهور مثل القهوة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Orobia%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "3 عصرًا إلى 11 مساءً حسب دليل 2026"
+  },
+  {
+   "id": "c-haven",
+   "name": "مقهى هافين",
+   "area": "طريق الملك فيصل، حي البوليفارد",
+   "about": "قهوته إثيوبية وحلاه المعروف سان سيباستيان. اطلع للجلسات العلوية، فالإطلالة من هناك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%87%D9%8A%DA%A4%D9%86%20HAVEN%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-8oz",
+   "name": "8OZ كافيه",
+   "area": "شارع الملك فهد، حي الرايب",
+   "about": "مقهى حديث يشوف الطبيعة اللي حوله، وحلاه غربي أشهره التوست الفرنسي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=8OZ%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-bauru",
+   "name": "باورو كافيه",
+   "area": "قرب غابة رغدان",
+   "about": "مقهى عصري هادي بجلسات داخل وبرّا. دليل المنطقة يذكر له موقعًا على طريق الملك فيصل ودليل 2026 يحطه عند رغدان، فافتح الخريطة أول.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D9%88%D8%B1%D9%88%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20BAURU%20%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "1 ظهرًا إلى نصف الليل حسب دليل 2026"
+  },
+  {
+   "id": "c-soul",
+   "name": "مطعم ومقهى سول",
+   "area": "وسط مدينة الباحة",
+   "about": "دوران بجلسات داخل وبرّا وتصميم مأخوذ من الطراز الأندلسي. مشهور بالبيتزا والريزوتو، وتكمل بعدها بالقهوة والحلا في مكانك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D8%B3%D9%88%D9%84%20Soul%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-bocca",
+   "name": "بوكا دي كافيه",
+   "area": "حي الباهر، مقابل الممشى السياحي",
+   "about": "الآيسكريم بنكهات كثيرة هو اللي يميزه، ومعه شوكولاتة بلجيكية وفطور. دوران بجلسات داخل وبرّا، فيناسب الصغار والكبار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D9%83%D8%A7%20%D8%AF%D9%8A%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-calma",
+   "name": "كالما كافيه",
+   "area": "حي النزهة، مدينة الباحة",
+   "about": "من أعلى مقاهي المدينة تقييمًا في قوائم فورسكوير، بين 8.9 و9. اختر الدور العلوي أو الجلسات الخارجية، وعنده فطور مع القهوة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%84%D9%85%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-short-stop",
+   "name": "شورت ستوب",
+   "area": "حي النزهة، مدينة الباحة",
+   "about": "مقهى ومخبز معًا، فالمخبوزات هنا هي الأصل والقهوة ترافقها. خدمته سريعة وفيه جلسات داخل وبرّا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Short%20Stop%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-sineen",
+   "name": "مقهى سينين",
+   "area": "طريق الملك فهد، مدينة الباحة",
+   "about": "مكان هادي لمن يبي يقعد ويتكلم، وجلساته داخل وبرّا. ومن طلباته قهوة V60 مع دونات محشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%B3%D9%8A%D9%86%D9%8A%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-culture",
+   "name": "كولتشر كافيه",
+   "area": "جنب أسواق المزرعة، مدينة الباحة",
+   "about": "مقهى صغير على قده يعرفونه الناس بالمعجنات والإسبريسو، وتقييمه 4.7 من نحو 700 مراجعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%84%D8%AA%D8%B4%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-bustan",
+   "name": "مطعم البستان",
+   "area": "داخل مجمع رغدان السياحي",
+   "about": "أقرب مطعم جلسات لغابة رغدان في قائمتنا، ومطبخه لبناني: مشاوٍ وكفتة وسلطات. بعض الزوار يقولون الكميات قليلة، فاطلب على هذا الحساب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D8%B1%D8%BA%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-boulevard",
+   "name": "بوليفارد الباحة",
+   "area": "حي الشفا، قرب متنزه الأمير حسام",
+   "about": "مطاعم ومقاهٍ جنب بعض، فإذا اختلفتوا كل واحد يختار وأنتم في نفس المكان. قريب من متنزه الأمير حسام، فاجمعهم في مسا واحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D9%84%D9%8A%D9%81%D8%A7%D8%B1%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-taloob",
+   "name": "مطعم طلوب المندي",
+   "area": "المندق",
+   "about": "اختار المندي وحده وترك غيره. الطلب بحجز قبلها بيوم على الأقل، فرتبها قبل ما تطلع للمندق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D9%84%D9%88%D8%A8%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-cold-roaster",
+   "name": "كولد محمصة ومقهى",
+   "area": "المحمدية، بلجرشي، قريب من سوق السبت",
+   "about": "يحمص قهوته بنفسه، فاسأله عن الحبوب اللي عنده قبل ما تطلب. قريب من سوق السبت بنحو 2 كم، ومن حلاه التوست الفرنسي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%84%D8%AF%20%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-souq-sabt",
+   "name": "سوق السبت",
+   "area": "بلجرشي",
+   "about": "سوق أسبوعي يقوم كل سبت في مكانه من نحو 4 قرون. تلقى فيه العسل والسمن والحبوب والتمر وفاكهة الموسم والنباتات العطرية، ومعها أكلات شعبية ومنتجات الأسر المنتجة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "كل سبت، والساعات ما ذكرتها المصادر"
+  },
+  {
+   "id": "m-burj-khairah",
+   "name": "مطعم البرج",
+   "area": "منتزه خيرة، المندق",
+   "about": "مبني على حافة الجبل في منتزه خيرة، وطاولاته تشوف الجبال حولك وقائمته واسعة. وفي المنتزه نفسه مقهى وممشى، فاجمع بينهم في طلعة وحدة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%20%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D8%AE%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-kadi-dhiayn",
+   "name": "باعة الكادي في ذي عين",
+   "area": "قرية ذي عين، المخواة",
+   "about": "يبيع أهل القرية الكادي عند مدخلها وداخل مزارعهم، في أكياس خيش يرشونها بالماء عشان يبقى باردًا وطريًا. وفي المزارع نفسها ينمو الموز البلدي، والجمعية التعاونية وزعت على المزارعين 400 شتلة منه حسب خبر في يونيو 2025.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B0%D9%8A%20%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "يوميًا، والعذق بين 15 و100 ريال تقريبًا حسب صحيفة اليوم في يناير 2024"
+  },
+  {
+   "id": "m-bukinaz-coffee",
+   "name": "مزرعة بو كناز للبن الشدوي",
+   "area": "جبل شدا، المخواة",
+   "about": "يمشي معك المزارع بين شجر البن ويحكي لك الطريق من الزراعة إلى التجهيز، ثم تجهز قهوتك العربية بيدك وتتذوق. الزيارة بحجز مسبق ضمن جولة، والطريق إلى الجبل يحتاج سائقًا متمكنًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Farsha%20Park%20%D8%B4%D8%AF%D8%A7%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "بحجز مسبق عبر منصات التجارب، والموعد يتأكد بعد الطلب"
+  },
+  {
+   "id": "m-souq-tholatha",
+   "name": "سوق الثلاثاء",
+   "area": "المخواة",
+   "about": "يبدأ من فجر كل ثلاثاء، وتاريخه أكثر من 200 سنة. ينزل له الباعة من قرى تهامة بالسمن والعسل والهيل والبهارات، وبالكادي والشيح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A7%D9%84%D9%85%D8%AE%D9%88%D8%A7%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "كل ثلاثاء من الصباح الباكر"
+  },
+  {
+   "id": "m-jisr-farm",
+   "name": "مزرعة الجسر",
+   "area": "قرية القريع، بلجرشي",
+   "about": "مزرعة عائلة فتحوها للزوار، وفيها جسر خشبي معلق طوله 100 متر تمشي فوقه بين نحو 300 شجرة، منها الرمان والعنب والمشمش والخوخ. وفيها مقهى ومشتل وقنوات ماء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%B9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-ayed",
+   "name": "نزل العايد",
+   "area": "بني كبير",
+   "about": "نزل تراثي تتفرج فيه على أدوات البيوت القديمة وقطعها، ثم تأكل من الوجبات الشعبية. وتقدم فيه فرق الفنون الشعبية عروضها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%B2%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%A8%D9%86%D9%8A%20%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "من 11 صباحًا إلى 9 مساءً حسب دليل المنطقة السياحي، والدليل بلا تاريخ"
+  },
+  {
+   "id": "m-dosiyah",
+   "name": "مزرعة الدوسية",
+   "area": "محافظة الحجرة",
+   "about": "من أكبر مزارع النباتات العطرية في المملكة، ومنتجاتها عضوية وطبية وفيها المورينقا. وتزرع كذلك المانجو والليمون والسمسم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-souq-qilwah",
+   "name": "سوق الإثنين",
+   "area": "قلوة",
+   "about": "سوق قلوة الأسبوعي في تهامة، موعده الإثنين. وفي محافظات تهامة الثانية سوق الحجرة يوم الأحد وسوق غامد الزناد يوم السبت، إذا رتبت طريقك على أيامها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D9%82%D9%84%D9%88%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "كل إثنين حسب دليل المنطقة السياحي"
+  },
+  {
+   "id": "m-foul-khalloufa",
+   "name": "فول خلوفة، بلجرشي",
+   "area": "بلجرشي",
+   "about": "مطعم فول في بلجرشي، وأكثر مكان أكل علّق عليه الناس في قائمة الباحة على فورسكوير بين مطاعم المحافظة. يصلح فطور قبل ما تكمل لسوق السبت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%AE%D9%84%D9%88%D9%81%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-shadawi-foul",
+   "name": "مطعم الشدوي للفول و التميس",
+   "area": "بلجرشي",
+   "about": "فول وتميس في بلجرشي، ومصنف مكان فطور على فورسكوير. خيار ثانٍ للفطور المحلي في المحافظة غير فول خلوفة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B4%D8%AF%D9%88%D9%8A%20%D9%84%D9%84%D9%81%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B3%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "n-barouqi",
+   "name": "مزرعة البروقي",
+   "area": "وادي رسبا، المندق",
+   "about": "مدرجات زراعية قديمة وآبار رجّعها صاحبها وفتحها للناس، والجلسات تشوف الوادي تحتك. تأكل خبز تنور وأطباقًا شعبية تطبخها أسر منتجة، والفراولة والعسل من المزرعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%82%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "موسمها الصيف، وصاحبها قال للوطن في أغسطس 2024 إنها تقفل بعده. تأكد قبل ما تطلع"
+  },
+  {
+   "id": "n-hazem",
+   "name": "مزرعة الحزم الريفية",
+   "area": "محافظة المندق",
+   "about": "بدأ صاحبها يرمم مدرجاتها عام 2022 وزرعها رمانًا وحمضيات وبنًا. فيها مقهى وجلسات بين الشجر وشلالات صغيرة وأكواخ للإيجار، وفي يوليو 2026 استضافت سوقًا موسميًا من 22 جناحًا للفاكهة والعسل والحرف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B2%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "n-dhiayn-meal",
+   "name": "فطور أو غداء في قرية ذي عين",
+   "area": "قرية ذي عين، المخواة",
+   "about": "سفرة شعبية بحجز مسبق في القرية الحجرية، والتجربة نحو 3 ساعات تمشي فيها على راحتك. الفطور نواشف وفول وإيدام لحم وعدس، والغداء حنيذ غنم مع إيدام دجاج وخضار ورز وخبز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B0%D9%8A%20%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "بحجز مسبق على منصات التجارب، والموعد يطلع وقت الحجز"
+  },
+  {
+   "id": "n-jamra",
+   "name": "مطعم جمرة",
+   "area": "منتجع قمرة، شارع منتزه غابة خيرة",
+   "about": "نار في الوسط وطاولات برا، والشوي على اللهب مباشرة من مكونات محلية طازجة. يبدأ من الغروب، فخله آخر محطة بعد يوم في غابة خيرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gamra%20Mountain%20Resort%20by%20Mantis%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "من الغروب حسب موقع المنتجع، والساعات ما ذكرها"
+  },
+  {
+   "id": "n-hala",
+   "name": "مطعم هلا",
+   "area": "منتجع قمرة، شارع منتزه غابة خيرة",
+   "about": "مطعم المبنى الرئيسي في المنتجع، يفتح من الفطور إلى العشاء بأطباق عربية ومتوسطية. اختر الفطور، لأن إطلالته على الجبال أحلى في الصباح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gamra%20Mountain%20Resort%20by%20Mantis%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "من الفطور إلى العشاء حسب موقع أكور"
+  },
+  {
+   "id": "n-muqannah",
+   "name": "ركن الخبزة المقناة في مهرجان الأطاولة",
+   "area": "قرية الأطاولة التراثية، القرى",
+   "about": "قرص من دقيق القمح ينفرد على حجر رقيق محمّى، يتغطى بالمشهف ويندفن في الجمر والرماد لين يستوي. ينقدم بالسمن والعسل، أو بالمرق واللبن، والخباز يسويه قدامك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "في أيام المهرجان فقط. نسخة 2026 بدأت 28 يوليو ومدتها 15 يومًا"
+  },
+  {
+   "id": "n-honey-souq",
+   "name": "سوق العسل عند جمعية النحالين",
+   "area": "مقر جمعية النحالين، بلجرشي",
+   "about": "تشتري العسل من أهله في مقر الجمعية، وفيه مركز للزوار والمبيعات ومعرض لمنتجات النحل وأدواته. السوق مخطط بـ25 محلًا، وعند الجمعية مختبر يفحص العسل وخط تعبئة تقدر تشوف شغله.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D9%84%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "الساعات ما ذكرتها المصادر، فاسأل الجمعية قبل ما تروح"
+  },
+  {
+   "id": "n-national-park-hotel",
+   "name": "مقهى ومطعم فندق المنتزه الوطني",
+   "area": "طريق الملك عبدالعزيز، بلجرشي",
+   "about": "أحلى ما فيه الشرفة، وتطلب عليها قهوتك أو شي خفيف والحدائق حول الفندق. فيه مقهى في البهو ومطعم يقدم الوجبات الثلاث، وتقييمات الناس لأكله متفاوتة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=National%20Park%20Hotel%20Baljurashi",
+   "page": "https://baha.naifalduraywish.com/eat.html",
+   "note": "بوفيه الفطور من 7:30 إلى 10 صباحًا حسب صفحة الحجز، وهي بلا تاريخ"
+  }
+ ]
+}
